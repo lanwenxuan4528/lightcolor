@@ -5,7 +5,7 @@
 <main>
 <header><div><h1>LightColor</h1><p>音频分段与灯光预测</p></div><div class="toolbar"><button id="portfolio-demo" class="button" type="button" hidden>载入示例</button><label class="button">载入已保存演示<input id="saved" type="file" accept=".json,application/json" hidden></label><label class="button">导入音频<input id="file" type="file" accept=".mp3,.wav,.flac" hidden></label><label class="button">上传歌词<input id="lyrics" type="file" accept=".lrc,.txt,text/plain" disabled hidden></label></div></header><p id="portfolio-note" hidden>使用示例曲试听和调灯。分析新歌曲请下载 Windows 版。音乐：刘宇宁《忠实观众》。 <a href="https://github.com/lanwenxuan4528/LightColor">源码和下载</a></p>
 <div class="layout">
-<section class="panel"><div class="heading"><h2>舞台预览</h2><span>正面观众视角</span></div><div id="stage"></div><audio id="audio" controls preload="metadata"></audio></section>
+<section class="panel"><div class="heading"><h2>舞台预览</h2><span>请点击「载入示例」</span><span>正面观众视角</span></div><div id="stage"></div><audio id="audio" controls preload="metadata"></audio></section>
 <aside class="panel inspector"><h2>段落灯光</h2><div id="summary">导入 MP3、WAV 或 FLAC</div><p id="lyrics-state" hidden style="margin:4px 0;color:#adb6c5"></p><button id="lyrics-clear" type="button" hidden>仅用音频效价</button><p id="status" role="status" aria-live="polite"></p><label class="palette-label" for="palette-rule">配色规则</label>
 <select id="palette-rule" style="width:100%;margin-bottom:12px;padding:8px;color:inherit;background:#293446;border:1px solid #4c5769;border-radius:7px"><option value="category">按段落情绪配色</option><option value="scores">按唤醒度与效价配色</option><option value="original">原版配色</option></select>
 <button id="complete-mood" type="button" hidden style="margin-bottom:10px">补算段落情绪</button><label class="palette-label" for="palette">配色方案</label>
