@@ -5,6 +5,12 @@
 - [打开网页演示](https://lanwenxuan4528.github.io/lightcolor/) · GitHub Pages 启用后，点击「载入示例」，随后播放音频。可拖动时间轴、切换配色、调色或移动换色点。
 - [下载 Windows 64 位离线版](https://github.com/lanwenxuan4528/LightColor/releases/tag/v1.0.0) · Release 发布后，解压完整目录并双击 `Start.cmd`。包内含 Python 运行时和所需模型。
 
+## 产品案例
+
+LightColor 面向舞台灯光编排灯光师。案例介绍了从载入音频、预览和微调灯光到导出复演的流程，以及背后的模型和灯光规则。
+
+[查看产品案例（PDF）](./docs/lightcolor-product-case.pdf)
+
 ## 新歌曲分析
 
 在线演示重放示例曲的预计算结果。上传任意歌曲并识别新段落需要运行本地 Python 模型后台。请下载离线版，导入 MP3、WAV 或 FLAC。分析后也可上传 LRC 或 TXT，让歌词参与效价评分。复演时可先加载导出的时间表，再打开对应的音频。
