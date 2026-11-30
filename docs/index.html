@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LightColor · 音乐舞台灯光预测</title><link rel="stylesheet" href="./style.css?v=inspector-actions"></head>
+<body>
+<main>
+<header><div><h1>LightColor</h1><p>音频分段与灯光预测</p></div><div class="toolbar"><button id="portfolio-demo" class="button" type="button" hidden>载入示例</button><label class="button">载入已保存演示<input id="saved" type="file" accept=".json,application/json" hidden></label><label class="button">导入音频<input id="file" type="file" accept=".mp3,.wav,.flac" hidden></label><label class="button">上传歌词<input id="lyrics" type="file" accept=".lrc,.txt,text/plain" disabled hidden></label></div></header><p id="portfolio-note" hidden>使用示例曲试听和调灯。分析新歌曲请下载 Windows 版。音乐：Karissa Hobbs《Let’s Go Fishin’》（<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>）。 <a href="https://github.com/lanwenxuan4528/LightColor">源码和下载</a></p>
+<div class="layout">
+<section class="panel"><div class="heading"><h2>舞台预览</h2><span>正面观众视角</span></div><div id="stage"></div><audio id="audio" controls preload="metadata"></audio></section>
+<aside class="panel inspector"><h2>段落灯光</h2><div id="summary">导入 MP3、WAV 或 FLAC</div><p id="lyrics-state" hidden style="margin:4px 0;color:#adb6c5"></p><button id="lyrics-clear" type="button" hidden>仅用音频效价</button><p id="status" role="status" aria-live="polite"></p><label class="palette-label" for="palette-rule">配色规则</label>
+<select id="palette-rule" style="width:100%;margin-bottom:12px;padding:8px;color:inherit;background:#293446;border:1px solid #4c5769;border-radius:7px"><option value="category">按段落情绪配色</option><option value="scores">按唤醒度与效价配色</option><option value="original">原版配色</option></select>
+<button id="complete-mood" type="button" hidden style="margin-bottom:10px">补算段落情绪</button><label class="palette-label" for="palette">配色方案</label>
+<select id="palette" disabled><option>分析后生成三套配色</option></select>
+<fieldset id="controls" disabled>
+<legend id="segment">选择一个段落</legend><p id="segment-scores" style="margin:0 0 10px;color:#adb6c5"></p>
+<label>色度 <output></output><input data-key="h" type="range" min="0" max="360"><span class="color-reference" aria-hidden="true"></span></label>
+<label>饱和度 <output></output><input data-key="s" type="range" min="0" max="100"><span class="color-reference" aria-hidden="true"></span></label>
+<label>明度 <output></output><input data-key="l" type="range" min="0" max="100"><span class="color-reference" aria-hidden="true"></span></label>
+<div id="boundary-controls" hidden>
+<label>段首切换点（秒） <input id="boundary-time" type="number" step="0.001"></label>
+<input id="boundary-slider" type="range" step="0.001" aria-label="拖动段首切换点">
+<p style="margin:4px 0 12px;color:#adb6c5">同时移动上一段的结束时间</p>
+</div>
+</fieldset>
+<div class="inspector-actions"><button id="reset" type="button" disabled>恢复预测</button><button id="export" type="button" disabled>导出灯光时间表</button></div><p id="export-result" role="status"></p></aside>
+</div>
+<section class="panel track"><div class="heading"><h2>音乐时间轴</h2><span id="time">00:00 / 00:00</span></div>
+<div id="sections" aria-label="音乐段落"></div><div class="wave"><canvas id="wave" height="70"></canvas><i id="head"></i><input type="range" id="seek" min="0" max="1" step="0.001" value="0" aria-label="定位音轨" disabled></div>
+<div id="list" aria-label="段落列表"></div></section>
+
+</main><script type="module" src="./app.js?v=switch-50"></script></body></html>
+

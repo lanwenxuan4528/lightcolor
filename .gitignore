@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.log
+runtime/
+models/
+/exports/
+/cache/
+/backups/
+*.zip
+!/docs/assets/models/
+!/docs/assets/models/**
