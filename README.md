@@ -2,8 +2,8 @@
 
 面向舞台灯光编排灯光师。用音乐结构、情绪和重鼓点生成灯光草案，在正面观众视角检查换色和闪烁，再微调并导出灯光时间表。
 
-- [打开网页演示](https://lanwenxuan4528.github.io/LightColor/) · 点击「载入示例」，随后播放音频。可拖动时间轴、切换配色、调色或移动换色点。
-- [下载 Windows 64 位离线版](https://github.com/lanwenxuan4528/LightColor/releases/tag/v1.0.0) · 解压完整目录并双击 `Start.cmd`。包内含 Python 运行时和所需模型。
+- [打开网页演示](https://lanwenxuan4528.github.io/lightcolor/) · GitHub Pages 启用后，点击「载入示例」，随后播放音频。可拖动时间轴、切换配色、调色或移动换色点。
+- [下载 Windows 64 位离线版](https://github.com/lanwenxuan4528/LightColor/releases/tag/v1.0.0) · Release 发布后，解压完整目录并双击 `Start.cmd`。包内含 Python 运行时和所需模型。
 
 ## 新歌曲分析
 
