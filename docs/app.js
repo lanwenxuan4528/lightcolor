@@ -589,15 +589,15 @@ if(portfolio && demoButton) {
     status.textContent='正在加载示例…'
     try {
       const read=async name=>{
-        const result=await fetch(new URL('demo/'+name,import.meta.url))
+        const result=await fetch(new URL(name,import.meta.url))
         if(!result.ok) throw new Error('示例文件加载失败')
         return result
       }
       const [recording, structure]=await Promise.all([
-        fetch('https://librosa.org/data/audio/Karissa_Hobbs_-_Lets_Go_Fishin.hq.ogg').then(response=>{if(!response.ok) throw new Error('示例音频加载失败'); return response.blob()}),
-        read('analysis.json').then(response=>response.json()),
+        read('zhongshi-guanzhong.ogg').then(response=>response.blob()),
+        read('zhongshi-guanzhong.json').then(response=>response.json()),
       ])
-      const file=new File([recording],'lets-go-fishin.ogg',{type:'audio/ogg'})
+      const file=new File([recording],'zhongshi-guanzhong.ogg',{type:'audio/ogg'})
       const decoded=await new OfflineAudioContext(1,1,16000).decodeAudioData(await file.arrayBuffer())
       duration=decoded.duration
       whole=aggregate(structure.points,0,duration)
@@ -623,4 +623,3 @@ if(portfolio && demoButton) {
     } finally {demoButton.disabled=false}
   }
 }
-
