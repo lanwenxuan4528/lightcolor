@@ -14,9 +14,3 @@
 - `backend/app` · FastAPI 服务，HTDemucs 分轨，All-In-One-Infer 与 Harmonix 八折模型识别结构，鼓轨强瞬态检测。
 - `docs` · GitHub Pages 发布目录。Three.js 舞台模拟，Essentia MusiCNN 与 DEAM 情绪回归，段落情绪分类，歌词词典规则与灯光时间轴。
 - `Start.cmd` · Windows 离线包启动脚本，使用包内运行时。仓库源码依赖独立的运行时和权重，完整运行请用 Release 附件。
-
-## 示例与第三方许可
-
-示例音乐为 Karissa Hobbs 的 [Let’s Go Fishin’](https://freemusicarchive.org/music/Karissa_Hobbs/Age_of_Flowers/09_Lets_Go_Fishin/)，由 librosa [示例库](https://librosa.org/doc/latest/recordings.html)提供。按当前示例文档标注的 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 署名，录音用于非商业演示，网页附有派生分析结果。
-
-Three.js 许可见 `docs/LICENSE`。浏览器模型许可见 `docs/assets/models/LICENSE`。后台权重和依赖的许可见离线包内 README 和随附许可文件。Harmonix 权重按其上游许可使用。
